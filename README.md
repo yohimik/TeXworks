@@ -1,3 +1,3 @@
-# TexWorks
+# TeXworks
 
-This repository contains LaTeX documents and projects that I have developed
+LaTeX-based documents and projects showcasing my work with typesetting and document preparation.
