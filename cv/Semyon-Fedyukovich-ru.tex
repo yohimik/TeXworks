@@ -1,0 +1,133 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=15mm,vmargin=12.5mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{SourceSansPro}[Extension=.otf,UprightFont=*-Regular,
+  BoldFont=*-Bold,ItalicFont=*-RegularIt,BoldItalicFont=*-BoldIt,Ligatures=NoCommon]
+\usepackage[english,russian]{babel}
+\usepackage{enumitem,microtype}
+\usepackage[hidelinks,pdfauthor={Семён Федюкович},
+  pdftitle={Семён Федюкович — Архитектор ПО, руководитель команды разработки, старший разработчик}]{hyperref}
+\hyphenpenalty=10000
+\pagestyle{empty}
+\linespread{1.06}
+\setlength{\parindent}{0pt}
+\newcommand{\heading}[1]{\par\addvspace{8pt}{\large\bfseries#1\par
+  \vspace{2pt}\hrule height .55pt}\vskip 5pt\relax}
+\newcommand{\role}[4]{%
+  \par\addvspace{14pt}\textbf{#1} \enspace\textbar\enspace #2 \sep {\small #3}\hfill{\small #4}\par}
+\newcommand{\stack}[1]{{\fontsize{10}{13.5}\selectfont\textbf{Навыки} \textbar{} #1\par}}
+\newcommand{\entry}[2]{\par\addvspace{7pt}\textbf{#1} \textbar{} #2\par}
+\newcommand{\sep}{\enspace\textperiodcentered\enspace}
+\begin{document}
+\raggedright
+{\fontsize{27}{30}\selectfont\bfseries Семён Федюкович\par}
+\vspace{3pt}
+{\large Архитектор ПО \sep Руководитель команды разработки \sep Старший разработчик\par}
+\vspace{5pt}
+{\small Санкт-Петербург, Россия \sep \href{mailto:yohimik@gmail.com}{yohimik@gmail.com}
+\sep \href{https://github.com/yohimik}{github.com/yohimik}
+\sep \href{https://dispat.dev}{dispat.dev}\par}
+
+\heading{О себе}
+С 2011 года создаю веб-сервисы для финансов, видеосвязи и генеративного ИИ. Проектирую базы данных, монолиты и микросервисы с низкой задержкой под нагрузкой. Использую теорию графов и шаблоны проектирования для повышения безопасности систем.
+
+\setlist[itemize]{leftmargin=1.3em,parsep=0pt,topsep=2pt,itemsep=1.5pt}
+\heading{Опыт работы}
+\role{Архитектор ПО}{MyWhoosh}{Абу-Даби, ОАЭ}{сент. 2025 — сент. 2026}
+\begin{itemize}
+\item Проектировал архитектуру новых функций и планировал их внедрение с менеджерами проектов.
+\item Находил узкие места в работающих системах и предлагал способы масштабирования сервисов.
+\item Проводил технические собеседования с разработчиками.
+\end{itemize}
+\stack{Go, Python, TypeScript, Node.js, NestJS, React, Next.js, Svelte, MUI, Redux, RTK Query, Vite, WebSocket, XMPP, WebRTC, Jitsi, PostgreSQL, Redis, AWS, Docker, Docker Compose, Linux, Git, Jenkins, UML, Claude, ChatGPT}
+
+\role{Старший фулстек-разработчик}{HiQo Solutions}{Удалённо, Тбилиси, Грузия}{нояб. 2023 — янв. 2025}
+\begin{itemize}
+\item Руководил разработкой продукта на базе генеративного ИИ от идеи до запуска.
+\item Демонстрировал продукт заказчикам и учитывал их отзывы при планировании спринтов.
+\item Оценивал технические знания кандидатов и их подход к решению задач.
+\end{itemize}
+\stack{TypeScript, React, Next.js, React Native, MUI, Redux, Webpack, NestJS, PostgreSQL, Stripe, Kafka, BullMQ, Git, ChatGPT~API, OAuth, SendGrid, FFmpeg, HTML-to-PDF, Jest, Azure, Docker, Docker Compose, Linux, GitLab CI/CD}
+
+\role{Фулстек-разработчик}{Klika Tech}{Удалённо, Грузия}{окт. 2022 — июнь 2023}
+\begin{itemize}
+\item Разрабатывал и поддерживал облачную инфраструктуру и микросервисы для IoT-платформы.
+\item Сравнивал стоимость хранения логов у разных провайдеров и описывал архитектуру решений.
+\item Проводил планирование спринтов и ретроспективы.
+\end{itemize}
+\stack{TypeScript, GraphQL, AWS Lambda, Amazon Neptune, Amazon Timestream, MongoDB, Docker, Kubernetes, Linux, Git, Lerna, Mocha, Chai, Jest, LaTeX}
+
+\role{Фронтенд- и фулстек-разработчик}{Urban Sharing}{Удалённо, Грузия}{июль 2021 — июнь 2022}
+\begin{itemize}
+\item Разрабатывал веб-приложения для европейских сервисов аренды городского транспорта.
+\item Планировал задачи для бэкенда и представлял результаты команды коллегам.
+\end{itemize}
+\stack{TypeScript, Next.js, MUI, GraphQL, REST APIs, PostgreSQL, Google Cloud (GCP), Stripe, OAuth, Mocha, Git, Lerna}
+
+\par\addvspace{14pt}\textbf{Fora Soft} \enspace\textbar\enspace {\small Санкт-Петербург, Россия}\hfill{\small июнь 2019 — февр. 2021}\par
+\begin{list}{\textbullet}{\setlength{\leftmargin}{1.3em}\setlength{\topsep}{3pt}\setlength{\itemsep}{9pt}\setlength{\parsep}{0pt}}
+\item \textbf{Старший фулстек-разработчик} \sep \textbf{Повышение} \sep авг. 2020 — февр. 2021
+\begin{itemize}[label=\textbullet]
+\item Спроектировал и запустил веб-приложение и микросервисы для управления видеопроектами.
+\item Создал многопоточный транскодер для параллельной обработки видео на облачных серверах.
+\item Настроил метрики по логам, проводил ревью кода и семинары по СУБД и брокерам сообщений.
+\end{itemize}
+\stack{TypeScript, Express.js, микросервисы, MongoDB, Mongoose, RabbitMQ, Redis, FFmpeg, SendGrid, AWS, Amazon~EC2, Amazon~S3, Docker, Docker Compose, Docker Swarm, Linux}
+\item \textbf{Фулстек-разработчик (Middle)} \sep июнь 2019 — авг. 2020
+\begin{itemize}[label=\textbullet]
+\item Создал бэкенд и панель управления для iOS-сервиса репетиторства. Настроил медиасервер, подключил платежи и автоматизировал развёртывание.
+\end{itemize}
+\stack{Bootstrap, Redux, Express.js, Sequelize, MySQL, WebRTC, Twilio, Socket.IO, Linux, GitHub Actions}
+\end{list}
+\newpage
+\setlist[itemize]{leftmargin=1.3em,parsep=0pt,topsep=2pt,itemsep=1.5pt}
+\heading{Начало карьеры}
+\role{Младший бэкенд-разработчик}{Yumasoft}{Санкт-Петербург, Россия}{июнь 2018 — июнь 2019}
+\begin{itemize}
+\item Разработал и протестировал API для автоматизации ресторанных касс и доставки.
+\item Исправил ошибки в алгоритме определения принадлежности точки зоне доставки на сфере.
+\end{itemize}
+\stack{C\#, разработка API, автотесты, вычислительная геометрия, SOAP}
+
+\role{Веб-разработчик}{Фриланс}{Удалённо}{нояб. 2017 — июнь 2018}
+\begin{itemize}
+\item Верстал страницы по макетам и писал парсеры на Java и Node.js.
+\end{itemize}
+\stack{HTML, CSS, Java, Node.js}
+
+\heading{Избранные проекты}
+\entry{\href{https://github.com/yohimik/millsmess}{Millsmess}}{В 2022 году начал работу над проектом на Go. Создал горизонтально масштабируемый кластер игровых серверов с поддержкой TCP, UDP и WebRTC. Реализовал кроссплатформенную игру, трансляцию событий для зрителей и аудио- и видеочаты с возможностью записи. Подключил платёжный сервис.}
+\entry{Финансовый сервис (NDA)}{Перенёс данные о пополнениях и выводе средств из MySQL в ClickHouse.}
+\entry{\href{https://github.com/yohimik/dispat}{Dispat}}{Разработал на Go и TypeScript инструмент для CI/CD и управления релизами в многоязычных монорепозиториях, связанных репозиториях и группах сервисов с хореографией релизов.}
+\entry{\href{https://github.com/x8BitRain/webxash3d-fwgs}{WebXash3D-FWGS}}{Портировал движок Xash3D на WebAssembly для запуска Half-Life, Counter-Strike и модов в браузере. Использовал C, C++, Go и TypeScript. Добавил сетевую игру через WebRTC. Сообщество выросло до 150 с лишним участников, число скачиваний в npm превысило 300 в неделю.}
+\entry{WebKaM Remake}{Перенёс KaM Remake (Pascal) в браузер, добавил моды и сетевую игру по WebRTC.}
+
+\heading{Образование}
+\entry{Университет ИТМО}{Бакалавриат по направлению «Информатика и вычислительная техника»}
+Диплом «Автоматизация жизненного цикла веб-сервиса» (GitLab CI/CD, Node.js, Docker Compose, Lerna).
+\entry{Академическая гимназия им. Д. К. Фаддеева СПбГУ}{Математика и кибернетика}
+Участвовал в олимпиадах по программированию. Написал на Java компилятор для подмножества C++.
+
+\heading{Навыки}
+\fontsize{10.5}{12.4}\selectfont
+\renewcommand{\entry}[2]{\par\addvspace{3pt}\textbf{#1} \textbar{} #2\par}
+\entry{Архитектура}{Монолиты, микросервисы, базы данных, UML, паттерны, теория графов, безопасность}
+\entry{Разработка}{Фулстек, анализ производительности, автотесты}
+\entry{Основы информатики}{Алгоритмы и структуры данных, вычислительная геометрия}
+\entry{Языки программирования}{Go, TypeScript, JavaScript, Python, Java, C\#, C, C++, Pascal}
+\entry{Фронтенд}{React.js, React Native, Next.js, Svelte, Redux, RTK Query, Material UI (MUI), Bootstrap, HTML, CSS}
+\entry{Бэкенд}{Node.js, NestJS, Express.js, REST APIs, GraphQL, SOAP, HTTP, OAuth, JWT, Stripe, SendGrid, Twilio}
+\entry{Базы данных}{PostgreSQL, MySQL, ClickHouse, MongoDB, Redis, Mongoose, Sequelize}
+\entry{Связь и медиа}{Kafka, RabbitMQ, BullMQ, TCP, UDP, WebRTC, WebSocket, Socket.IO, XMPP, Jitsi, FFmpeg}
+\entry{Amazon Web Services}{AWS Lambda, EC2, S3, Neptune, Timestream, Amazon ECS on Fargate, ECR}
+\entry{Google Cloud Platform (GCP)}{Cloud Functions, Cloud Storage, Compute Engine, Cloud Run, Artifact Registry}
+\entry{Microsoft Azure}{Azure Functions, Blob Storage, Virtual Machines, Container Apps, Azure Container Registry}
+\entry{Инфраструктура}{Linux, удалённый доступ, Docker, Docker Compose, Docker Swarm, Kubernetes}
+\entry{Реестры образов}{GitHub Container Registry (GHCR), GitLab Container Registry}
+\entry{CI/CD}{GitLab CI/CD, GitHub Actions, Jenkins, CircleCI}
+\entry{Инструменты}{Git, Changesets, Nx, Lerna, Vite, Webpack, WebAssembly, Jest, Mocha, Chai, Jira, Confluence}
+\entry{ИИ и документы}{Claude, Claude Code, ChatGPT, ChatGPT~API, OpenAI Codex, LaTeX, генерация PDF из HTML}
+\entry{Руководство командой}{Чистый код, чистая архитектура, ревью кода, планирование, собеседования, демо}
+\par\addvspace{9pt}\textbf{Языки} \textbar{} Русский — родной \sep Английский — свободное владение в профессиональной сфере
+\end{document}

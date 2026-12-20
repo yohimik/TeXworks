@@ -1,0 +1,138 @@
+% Build with pdflatex. Russian text can be set with \foreignlanguage{russian}{...}.
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=15mm,right=15mm,top=12.5mm,bottom=12.5mm]{geometry}
+\usepackage[T2A,T1]{fontenc}
+\usepackage[russian,english]{babel}
+\usepackage[default]{sourcesanspro}
+\usepackage{enumitem,microtype}
+\usepackage[hidelinks,pdfauthor={Semyon Fedyukovich},
+  pdftitle={Semyon Fedyukovich - Software Architect, Engineering Team Lead, Senior Software Engineer}]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+% Preserve word boundaries and individual letters in copied text.
+\pdfinterwordspaceon
+\DisableLigatures[f]{encoding=T1}
+\hyphenpenalty=10000
+\pagestyle{empty}
+\linespread{1.06}
+\setlength{\parindent}{0pt}
+\newcommand{\heading}[1]{\par\addvspace{8pt}{\large\bfseries#1\par
+  \vspace{2pt}\hrule height .55pt}\vskip 5pt\relax}
+\newcommand{\role}[4]{%
+  \par\addvspace{14pt}\textbf{#1} \enspace\textbar\enspace #2 \sep {\small #3}\hfill{\small #4}\par}
+\newcommand{\stack}[1]{{\fontsize{10}{13.5}\selectfont\textbf{Skills} \textbar{} #1\par}}
+\newcommand{\entry}[2]{\par\addvspace{7pt}\textbf{#1} \textbar{} #2\par}
+\newcommand{\sep}{\enspace\textperiodcentered\enspace}
+\begin{document}
+\raggedright
+{\fontsize{27}{30}\selectfont\bfseries Semyon Fedyukovich\par}
+\vspace{3pt}
+{\large Software Architect \sep Engineering Team Lead \sep Senior Software Engineer\par}
+\vspace{5pt}
+{\small Tbilisi, Georgia \sep \href{mailto:yohimik@gmail.com}{yohimik@gmail.com}
+\sep \href{https://www.linkedin.com/in/s-fedyukovich/}{linkedin.com/in/s-fedyukovich}
+\sep \href{https://github.com/yohimik}{github.com/yohimik}
+\sep \href{https://dispat.dev}{dispat.dev}\par}
+
+\heading{Profile}
+I’ve built web applications since 2011, including systems for financial data, real-time video and generative AI. I design databases and build low-latency systems for heavy workloads. I use graph theory to assess security risks and choose design patterns that fit each system, from monoliths to microservices.
+
+\setlist[itemize]{leftmargin=1.3em,parsep=0pt,topsep=2pt,itemsep=1.5pt}
+\heading{Experience}
+\role{Software Architect}{MyWhoosh}{Abu Dhabi, UAE}{Sep 2025 -- Sep 2026}
+\begin{itemize}
+\item Designed the architecture for new features and planned delivery with project managers.
+\item Diagnosed production bottlenecks and proposed ways to scale services.
+\item Conducted technical interviews with engineering candidates.
+\end{itemize}
+\stack{Go, Python, TypeScript, Node.js, NestJS, React, Next.js, Svelte, MUI, Redux, RTK Query, Vite, WebSocket, XMPP, WebRTC, Jitsi, PostgreSQL, Redis, AWS, Docker, Docker Compose, Linux, Git, Jenkins, UML, Claude, ChatGPT}
+
+\role{Senior Full-Stack Developer}{HiQo Solutions}{Remote, Tbilisi, Georgia}{Nov 2023 -- Jan 2025}
+\begin{itemize}
+\item Led full-stack development of a generative AI product from concept to production.
+\item Presented demos to clients and used their feedback to plan upcoming sprints.
+\item Interviewed developers to assess their technical knowledge and problem-solving skills.
+\end{itemize}
+\stack{TypeScript, React, Next.js, React Native, MUI, Redux, Webpack, NestJS, PostgreSQL, Stripe, Kafka, BullMQ, Git, ChatGPT~API, OAuth, SendGrid, FFmpeg, HTML-to-PDF, Jest, Azure, Docker, Docker Compose, Linux, GitLab CI/CD}
+
+\role{Full-Stack Developer}{Klika Tech}{Remote, Georgia}{Oct 2022 -- Jun 2023}
+\begin{itemize}
+\item Built and maintained cloud infrastructure and microservices for an IoT platform.
+\item Evaluated log storage providers, estimated costs and wrote solution architecture documents.
+\item Facilitated sprint planning and retrospectives.
+\end{itemize}
+\stack{TypeScript, GraphQL, AWS Lambda, Amazon Neptune, Amazon Timestream, MongoDB, Docker, Kubernetes, Linux, Git, Lerna, Mocha, Chai, Jest, LaTeX}
+
+\role{Frontend / Full-Stack Developer}{Urban Sharing}{Remote, Georgia}{Jul 2021 -- Jun 2022}
+\begin{itemize}
+\item Developed and supported web applications for shared mobility services across Europe.
+\item Planned backend tasks and presented the team’s work to the company.
+\end{itemize}
+\stack{TypeScript, Next.js, MUI, GraphQL, REST APIs, PostgreSQL, Google Cloud (GCP), Stripe, OAuth, Mocha, Git, Lerna}
+
+\par\addvspace{14pt}\textbf{Fora Soft} \enspace\textbar\enspace {\small St. Petersburg, Russia}\hfill{\small Jun 2019 -- Feb 2021}\par
+\begin{list}{\textbullet}{\setlength{\leftmargin}{1.3em}\setlength{\topsep}{3pt}\setlength{\itemsep}{9pt}\setlength{\parsep}{0pt}}
+\item \textbf{Senior Full-Stack Developer} \sep \textbf{Promoted} \sep Aug 2020 -- Feb 2021
+\begin{itemize}[label=\textbullet]
+\item Designed and deployed a video project management application and its backend microservices.
+\item Built a multithreaded transcoder that processed video segments in parallel across cloud servers.
+\item Built log-based metrics, reviewed code and taught workshops on databases and messaging.
+\end{itemize}
+\stack{TypeScript, Express.js, microservices, MongoDB, Mongoose, RabbitMQ, Redis, FFmpeg, SendGrid, AWS, Amazon~EC2, Amazon~S3, Docker, Docker Compose, Docker Swarm, Linux}
+\item \textbf{Mid-Level Full-Stack Developer} \sep Jun 2019 -- Aug 2020
+\begin{itemize}[label=\textbullet]
+\item Built backend services and an admin console for an iOS tutoring app. Set up media streaming, integrated payments and automated deployments.
+\end{itemize}
+\stack{Bootstrap, Redux, Express.js, Sequelize, MySQL, WebRTC, Twilio, Socket.IO, Linux, GitHub Actions}
+\end{list}
+\newpage
+\setlist[itemize]{leftmargin=1.3em,parsep=0pt,topsep=2pt,itemsep=1.5pt}
+\heading{Earlier experience}
+\role{Junior Backend Developer}{Yumasoft}{St. Petersburg, Russia}{Jun 2018 -- Jun 2019}
+\begin{itemize}
+\item Implemented and tested API endpoints for a restaurant point-of-sale and delivery platform.
+\item Fixed delivery zone checks by correcting point-in-polygon calculations on a sphere.
+\end{itemize}
+\stack{C\#, API development, automated testing, computational geometry, SOAP}
+
+\role{Web Developer}{Freelance}{Remote}{Nov 2017 -- Jun 2018}
+\begin{itemize}
+\item Built web pages from mockups and wrote data extraction tools in Java and Node.js.
+\end{itemize}
+\stack{HTML, CSS, Java, Node.js}
+
+\heading{Selected projects}
+\entry{\href{https://github.com/yohimik/millsmess}{Millsmess}}{Started Millsmess privately in 2022 and built a horizontally scalable cluster of Go game servers. Added cross-platform play over TCP, UDP and WebRTC, live event streaming for spectators and in-game audio and video chat with optional recording. Integrated a separate payment service.}
+\entry{Financial data migration (NDA)}{Moved high-volume deposit and withdrawal data from MySQL to ClickHouse.}
+\entry{\href{https://github.com/yohimik/dispat}{Dispat}}{Built a release and CI/CD tool in Go and TypeScript for polyglot monorepos, linked repositories and fleets of services that coordinate releases through choreography.}
+\entry{\href{https://github.com/x8BitRain/webxash3d-fwgs}{WebXash3D-FWGS}}{Ported the Xash3D engine to WebAssembly using C, C++, Go and TypeScript so players could run Half-Life, Counter-Strike and classic mods in a browser. Added multiplayer support via WebRTC. The project attracted over 150 community members and reached more than 300 weekly npm downloads.}
+\entry{WebKaM Remake}{Ported KaM Remake (Pascal) to the browser with classic mods and WebRTC multiplayer.}
+
+\heading{Education}
+\entry{ITMO University}{Bachelor's degree in Informatics and Computer Engineering}
+Thesis on \emph{Web Service Lifecycle Automation} using GitLab CI/CD, Node.js, Docker Compose and Lerna.
+\entry{Faddeev Academic Gymnasium, AG SPSU}{High school diploma in Mathematics and Cybernetics}
+Competed in programming olympiads and wrote a compiler in Java for a subset of C++.
+
+\heading{Skills}
+\fontsize{10.5}{12.4}\selectfont
+\renewcommand{\entry}[2]{\par\addvspace{3pt}\textbf{#1} \textbar{} #2\par}
+\entry{Architecture}{Monoliths, microservices, database design, UML, design patterns, graph theory, security analysis}
+\entry{Engineering}{Full-stack development, performance analysis, automated testing}
+\entry{Computer science}{Algorithms and data structures, computational geometry}
+\entry{Programming languages}{Go, TypeScript, JavaScript, Python, Java, C\#, C, C++, Pascal}
+\entry{Frontend}{React.js, React Native, Next.js, Svelte, Redux, RTK Query, Material UI (MUI), Bootstrap, HTML, CSS}
+\entry{Backend}{Node.js, NestJS, Express.js, REST APIs, GraphQL, SOAP, HTTP, OAuth, JWT, Stripe, SendGrid, Twilio}
+\entry{Databases}{PostgreSQL, MySQL, ClickHouse, MongoDB, Redis, Mongoose, Sequelize}
+\entry{Messaging and media}{Kafka, RabbitMQ, BullMQ, TCP, UDP, WebRTC, WebSocket, Socket.IO, XMPP, Jitsi, FFmpeg}
+\entry{Amazon Web Services}{AWS Lambda, EC2, S3, Neptune, Timestream, Amazon ECS on Fargate, ECR}
+\entry{Google Cloud Platform (GCP)}{Cloud Functions, Cloud Storage, Compute Engine, Cloud Run, Artifact Registry}
+\entry{Microsoft Azure}{Azure Functions, Blob Storage, Virtual Machines, Container Apps, Azure Container Registry}
+\entry{Infrastructure}{Linux, remote access, Docker, Docker Compose, Docker Swarm, Kubernetes}
+\entry{Container images}{GitHub Container Registry (GHCR), GitLab Container Registry}
+\entry{CI/CD}{GitLab CI/CD, GitHub Actions, Jenkins, CircleCI}
+\entry{Developer tools}{Git, Changesets, Nx, Lerna, Vite, Webpack, WebAssembly, Jest, Mocha, Chai, Jira, Confluence}
+\entry{AI and documents}{Claude, Claude Code, ChatGPT, ChatGPT~API, OpenAI Codex, LaTeX, HTML-to-PDF generation}
+\entry{Team leadership}{Clean Code, Clean Architecture, code reviews, sprint planning, interviews, client demos, teamwork}
+\par\addvspace{9pt}\textbf{Languages} \textbar{} Russian --- Native \sep English --- Full professional proficiency
+\end{document}

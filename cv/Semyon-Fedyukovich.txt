@@ -1,0 +1,99 @@
+Semyon Fedyukovich
+Software Architect · Engineering Team Lead · Senior Software Engineer
+Tbilisi, Georgia · yohimik@gmail.com · linkedin.com/in/s-fedyukovich · github.com/yohimik · dispat.dev
+
+PROFILE
+
+I’ve built web applications since 2011, including systems for financial data, real-time video and generative AI. I design databases and build low-latency systems for heavy workloads. I use graph theory to assess security risks and choose design patterns that fit each system, from monoliths to microservices.
+
+EXPERIENCE
+
+Software Architect | MyWhoosh
+Sep 2025 – Sep 2026 · Abu Dhabi, UAE
+• Designed the architecture for new features and planned delivery with project managers.
+• Diagnosed production bottlenecks and proposed ways to scale services.
+• Conducted technical interviews with engineering candidates.
+Skills | Go, Python, TypeScript, Node.js, NestJS, React, Next.js, Svelte, MUI, Redux, RTK Query, Vite, WebSocket, XMPP, WebRTC, Jitsi, PostgreSQL, Redis, AWS, Docker, Docker Compose, Linux, Git, Jenkins, UML, Claude, ChatGPT
+
+Senior Full-Stack Developer | HiQo Solutions
+Nov 2023 – Jan 2025 · Remote, Tbilisi, Georgia
+• Led full-stack development of a generative AI product from concept to production.
+• Presented demos to clients and used their feedback to plan upcoming sprints.
+• Interviewed developers to assess their technical knowledge and problem-solving skills.
+Skills | TypeScript, React, Next.js, React Native, MUI, Redux, Webpack, NestJS, PostgreSQL, Stripe, Kafka, BullMQ, Git, ChatGPT API, OAuth, SendGrid, FFmpeg, HTML-to-PDF, Jest, Azure, Docker, Docker Compose, Linux, GitLab CI/CD
+
+Full-Stack Developer | Klika Tech
+Oct 2022 – Jun 2023 · Remote, Georgia
+• Built and maintained cloud infrastructure and microservices for an IoT platform.
+• Evaluated log storage providers, estimated costs and wrote solution architecture documents.
+• Facilitated sprint planning and retrospectives.
+Skills | TypeScript, GraphQL, AWS Lambda, Amazon Neptune, Amazon Timestream, MongoDB, Docker, Kubernetes, Linux, Git, Lerna, Mocha, Chai, Jest, LaTeX
+
+Frontend / Full-Stack Developer | Urban Sharing
+Jul 2021 – Jun 2022 · Remote, Georgia
+• Developed and supported web applications for shared mobility services across Europe.
+• Planned backend tasks and presented the team’s work to the company.
+Skills | TypeScript, Next.js, MUI, GraphQL, REST APIs, PostgreSQL, Google Cloud (GCP), Stripe, OAuth, Mocha, Git, Lerna
+
+Fora Soft | St. Petersburg, Russia · Jun 2019 – Feb 2021
+• Senior Full-Stack Developer · Promoted · Aug 2020 – Feb 2021
+• Designed and deployed a video project management application and its backend microservices.
+• Built a multithreaded transcoder that processed video segments in parallel across cloud servers.
+• Built log-based metrics, reviewed code and taught workshops on databases and messaging.
+Skills | TypeScript, Express.js, microservices, MongoDB, Mongoose, RabbitMQ, Redis, FFmpeg, SendGrid, AWS, Amazon EC2, Amazon S3, Docker, Docker Compose, Docker Swarm, Linux
+
+• Mid-Level Full-Stack Developer · Jun 2019 – Aug 2020
+• Built backend services and an admin console for an iOS tutoring app. Set up media streaming, integrated payments and automated deployments.
+Skills | Bootstrap, Redux, Express.js, Sequelize, MySQL, WebRTC, Twilio, Socket.IO, Linux, GitHub Actions
+
+EARLIER EXPERIENCE
+
+Junior Backend Developer | Yumasoft
+Jun 2018 – Jun 2019 · St. Petersburg, Russia
+• Implemented and tested API endpoints for a restaurant point-of-sale and delivery platform.
+• Fixed delivery zone checks by correcting point-in-polygon calculations on a sphere.
+Skills | C#, API development, automated testing, computational geometry, SOAP
+
+Web Developer | Freelance
+Nov 2017 – Jun 2018 · Remote
+• Built web pages from mockups and wrote data extraction tools in Java and Node.js.
+Skills | HTML, CSS, Java, Node.js
+
+SELECTED PROJECTS
+
+Millsmess | Started Millsmess privately in 2022 and built a horizontally scalable cluster of Go game servers. Added cross-platform play over TCP, UDP and WebRTC, live event streaming for spectators and in-game audio and video chat with optional recording. Integrated a separate payment service.
+Financial data migration (NDA) | Moved high-volume deposit and withdrawal data from MySQL to ClickHouse.
+Dispat | Built a release and CI/CD tool in Go and TypeScript for polyglot monorepos, linked repositories and fleets of services that coordinate releases through choreography.
+WebXash3D-FWGS | Ported the Xash3D engine to WebAssembly using C, C++, Go and TypeScript so players could run Half-Life, Counter-Strike and classic mods in a browser. Added multiplayer support via WebRTC. The project attracted over 150 community members and reached more than 300 weekly npm downloads.
+WebKaM Remake | Ported KaM Remake (Pascal) to the browser with classic mods and WebRTC multiplayer.
+
+EDUCATION
+
+ITMO University | Bachelor’s degree in Informatics and Computer Engineering
+Thesis on Web Service Lifecycle Automation using GitLab CI/CD, Node.js, Docker Compose and Lerna.
+Faddeev Academic Gymnasium, AG SPSU | High school diploma in Mathematics and Cybernetics
+Competed in programming olympiads and wrote a compiler in Java for a subset of C++.
+
+SKILLS
+
+Architecture | Monoliths, microservices, database design, UML, design patterns, graph theory, security analysis
+Engineering | Full-stack development, performance analysis, automated testing
+Computer science | Algorithms and data structures, computational geometry
+Programming languages | Go, TypeScript, JavaScript, Python, Java, C#, C, C++, Pascal
+Frontend | React.js, React Native, Next.js, Svelte, Redux, RTK Query, Material UI (MUI), Bootstrap, HTML, CSS
+Backend | Node.js, NestJS, Express.js, REST APIs, GraphQL, SOAP, HTTP, OAuth, JWT, Stripe, SendGrid, Twilio
+Databases | PostgreSQL, MySQL, ClickHouse, MongoDB, Redis, Mongoose, Sequelize
+Messaging and media | Kafka, RabbitMQ, BullMQ, TCP, UDP, WebRTC, WebSocket, Socket.IO, XMPP, Jitsi, FFmpeg
+Amazon Web Services | AWS Lambda, EC2, S3, Neptune, Timestream, Amazon ECS on Fargate, ECR
+Google Cloud Platform (GCP) | Cloud Functions, Cloud Storage, Compute Engine, Cloud Run, Artifact Registry
+Microsoft Azure | Azure Functions, Blob Storage, Virtual Machines, Container Apps, Azure Container Registry
+Infrastructure | Linux, remote access, Docker, Docker Compose, Docker Swarm, Kubernetes
+Container images | GitHub Container Registry (GHCR), GitLab Container Registry
+CI/CD | GitLab CI/CD, GitHub Actions, Jenkins, CircleCI
+Developer tools | Git, Changesets, Nx, Lerna, Vite, Webpack, WebAssembly, Jest, Mocha, Chai, Jira, Confluence
+AI and documents | Claude, Claude Code, ChatGPT, ChatGPT API, OpenAI Codex, LaTeX, HTML-to-PDF generation
+Team leadership | Clean Code, Clean Architecture, code reviews, sprint planning, interviews, client demos, teamwork
+
+LANGUAGES
+
+Russian — Native · English — Full professional proficiency
